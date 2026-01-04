@@ -37,11 +37,6 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 
-## 📈 GitHub Statistics
-
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=tevinbisuali&show_icons=true&theme=default&hide_border=true" alt="Tevin's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tevinbisuali&layout=compact&theme=default&hide_border=true" alt="Top Languages" /> |
-| ------------- | ------------- |
-
 ## 🚀 Featured Projects
 
 ### [Azure Infrastructure with Terraform](link-to-repository)
